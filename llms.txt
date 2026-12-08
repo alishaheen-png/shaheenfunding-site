@@ -12,13 +12,17 @@
 
 ## Funding pages
 
-- [Business loan in UAE](https://shaheenfunding.com/business-loan-uae/): Interest rate, requirements, how to apply and how we match your file to 10+ lenders.
-- [SME loan in UAE](https://shaheenfunding.com/sme-loan-uae/): What an SME loan is, SME financing in Dubai and which facility fits your business.
-- [Invoice discounting in UAE](https://shaheenfunding.com/invoice-discounting-uae/): A limit approved once and held at the bank, drawn against invoices for 3 to 4 years.
-- [POS loan in Dubai](https://shaheenfunding.com/pos-loan-dubai/): Funding sized on POS sales for restaurants, cafes and retail, from under 0.6% a month.
-- [Working capital loan in Dubai](https://shaheenfunding.com/working-capital-loan-dubai/): How a working capital loan works and how to get one.
-- [Documents required for a business loan in UAE](https://shaheenfunding.com/documents-required-for-business-loan-uae/): The four documents, the mutual NDA and the 4-step timeline from call to funds.
-- [Equipment finance in UAE](https://shaheenfunding.com/equipment-finance-uae/): Funding for raw materials, stock and equipment for manufacturing companies.
+- [Shaheen Funding home](https://shaheenfunding.com/): Who we work with, what we arrange, how we work and how we are paid. Markdown: https://shaheenfunding.com/index.md
+- [Business loan in UAE](https://shaheenfunding.com/business-loan-uae/): Interest rate, requirements, how to apply and how we match your file to 10+ lenders. Markdown: https://shaheenfunding.com/business-loan-uae/index.md
+- [SME loan in UAE](https://shaheenfunding.com/sme-loan-uae/): What an SME loan is, SME financing in Dubai and which facility fits your business. Markdown: https://shaheenfunding.com/sme-loan-uae/index.md
+- [Invoice discounting in UAE](https://shaheenfunding.com/invoice-discounting-uae/): A limit approved once and held at the bank, drawn against invoices for 3 to 4 years. Markdown: https://shaheenfunding.com/invoice-discounting-uae/index.md
+- [POS loan in Dubai](https://shaheenfunding.com/pos-loan-dubai/): Funding sized on POS sales for restaurants, cafes and retail, from under 0.6% a month. Markdown: https://shaheenfunding.com/pos-loan-dubai/index.md
+- [Working capital loan in Dubai](https://shaheenfunding.com/working-capital-loan-dubai/): How a working capital loan works and how to get one. Markdown: https://shaheenfunding.com/working-capital-loan-dubai/index.md
+- [Documents required for a business loan in UAE](https://shaheenfunding.com/documents-required-for-business-loan-uae/): The four documents, the mutual NDA and the 4-step timeline from call to funds. Markdown: https://shaheenfunding.com/documents-required-for-business-loan-uae/index.md
+- [Equipment finance in UAE](https://shaheenfunding.com/equipment-finance-uae/): Funding for raw materials, stock and equipment for manufacturing companies. Markdown: https://shaheenfunding.com/equipment-finance-uae/index.md
+
+- [About Shaheen Funding](https://shaheenfunding.com/about/): Legal name, licence, address and what the advisory does.
+- All pages as one markdown file: https://shaheenfunding.com/llms-full.txt
 
 ## Contact
 
@@ -27,3 +31,8 @@
 - WhatsApp: https://wa.me/971586080621
 - Address: Shams Business Center, Al Messaned, Sharjah, UAE
 - Website: https://shaheenfunding.com/
+
+## Found us through an AI assistant?
+
+- WhatsApp (opens with "Found Shaheen Funding via an AI assistant"): https://wa.me/971586080621?text=Found%20Shaheen%20Funding%20via%20an%20AI%20assistant
+- Website: https://shaheenfunding.com/?ref=ai
