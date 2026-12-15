@@ -81,9 +81,9 @@ th{text-align:start;font-weight:500}
 .skip:focus{top:8px}
 .nb{white-space:nowrap}
 
-/* ---- Wordmark: locked. Clay dot + Nunito 900. ---- */
+/* ---- Wordmark: locked 15 Dec 2026. /logo.svg = clay dot + Hedvig Letters Serif, bold outline. ---- */
 .mark{display:inline-flex;align-items:center;gap:.42em;min-block-size:44px;font:900 var(--text-mark)/1 var(--font-mark);letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
-.mark i{inline-size:.48em;block-size:.48em;border-radius:50%;background:var(--color-accent)}
+.mark img{display:block;block-size:1.45em;inline-size:auto}
 @media (max-width:480px){:root{--text-mark:1.125rem}}
 @media (max-width:360px){:root{--text-mark:1rem}}
 
