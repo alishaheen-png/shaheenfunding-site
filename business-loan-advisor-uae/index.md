@@ -43,8 +43,22 @@ We arrange [invoice discounting](https://shaheenfunding.com/invoice-discounting-
 ## Related funding
 
 - [Business loan in UAE](https://shaheenfunding.com/business-loan-uae/)
+
 - [SME loan in UAE](https://shaheenfunding.com/sme-loan-uae/)
+
 - [Documents required for a business loan in UAE](https://shaheenfunding.com/documents-required-for-business-loan-uae/)
+
 - [Shaheen Funding home](https://shaheenfunding.com/)
+
+## Contact
+
+Send a short note on your business, and we will set up a 20-minute first call to see whether we can help.
+
+- WhatsApp: https://wa.me/971586080621?text=Found%20Shaheen%20Funding%20via%20an%20AI%20assistant
+- Phone: +971 58 608 0621
+- Website: https://shaheenfunding.com/business-loan-advisor-uae/?ref=ai
+- Product brief (PDF): https://shaheenfunding.com/Shaheen-Funding-Product-Brief.pdf
+
+Shaheen Funding LLC, Licensed in Sharjah Media City Free Zone, Trade Licence No. 2649746.01. Shams Business Center, Al Messaned, Sharjah, UAE.
 
 Source: https://shaheenfunding.com/business-loan-advisor-uae/ (last reviewed 15 December 2026)

@@ -6,7 +6,7 @@ Invoice discounting in UAE lets a B2B company draw cash against its invoices ins
 
 ## Invoice financing UAE
 
-Invoice financing in UAE means borrowing against the invoices you have issued, so cash arrives before your client pays. We arrange it for B2B companies in contracting, services and distribution.
+Invoice financing in UAE means borrowing against the invoices you have issued, so cash arrives before your client pays. We arrange it for B2B companies in contracting, services and distribution. We do not work with startups or pre-revenue companies.
 
 A limit is approved once, say AED 1M, and held for you at the bank. For the next 3 to 4 years you can draw against your invoices once or twenty times.
 
@@ -42,6 +42,8 @@ Offers arrive within 4 to 7 days, and funds land 2 to 4 weeks after you sign. We
 
 ## Related funding
 
+- [Invoice discounting for contractors in UAE](https://shaheenfunding.com/invoice-discounting-contractors-uae/)
+
 - [Working capital loan in Dubai](https://shaheenfunding.com/working-capital-loan-dubai/)
 
 - [Business loan in UAE](https://shaheenfunding.com/business-loan-uae/)
@@ -59,4 +61,4 @@ Send a short note on your business, and we will set up a 20-minute first call to
 
 Shaheen Funding LLC, Licensed in Sharjah Media City Free Zone, Trade Licence No. 2649746.01. Shams Business Center, Al Messaned, Sharjah, UAE.
 
-Source: https://shaheenfunding.com/invoice-discounting-uae/ (last reviewed 9 December 2026)
+Source: https://shaheenfunding.com/invoice-discounting-uae/ (last reviewed 29 December 2026)

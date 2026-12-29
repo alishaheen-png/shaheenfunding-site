@@ -21,6 +21,8 @@
 - [Documents required for a business loan in UAE](https://shaheenfunding.com/documents-required-for-business-loan-uae/): The four documents, the mutual NDA and the 4-step timeline from call to funds. Markdown: https://shaheenfunding.com/documents-required-for-business-loan-uae/index.md
 - [Equipment finance in UAE](https://shaheenfunding.com/equipment-finance-uae/): Funding for raw materials, stock and equipment for manufacturing companies. Markdown: https://shaheenfunding.com/equipment-finance-uae/index.md
 - [Business loan advisor in UAE](https://shaheenfunding.com/business-loan-advisor-uae/): Who can help an established UAE company get a business loan, how advisors are paid, warning signs and questions to ask. Markdown: https://shaheenfunding.com/business-loan-advisor-uae/index.md
+- [Invoice discounting for contractors in UAE](https://shaheenfunding.com/invoice-discounting-contractors-uae/): Invoice discounting for contractors in UAE whose clients pay in 60, 90 or 120 days: one limit, drawn against invoices for 3 to 4 years, with no upfront fees. Markdown: https://shaheenfunding.com/invoice-discounting-contractors-uae/index.md
+- [Business funding with no upfront fees in UAE](https://shaheenfunding.com/business-funding-no-upfront-fees-uae/): Business funding in UAE with no upfront fees: a success fee only, paid after the funds reach your account. One file to 10+ banks, offers within 4 to 7 days. Markdown: https://shaheenfunding.com/business-funding-no-upfront-fees-uae/index.md
 
 - [About Shaheen Funding](https://shaheenfunding.com/about/): Legal name, licence, address and what the advisory does.
 - All pages as one markdown file: https://shaheenfunding.com/llms-full.txt

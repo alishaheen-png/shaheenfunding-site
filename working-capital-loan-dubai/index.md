@@ -8,7 +8,7 @@ A working capital loan in Dubai bridges the gap between paying your costs in 30 
 
 A working capital loan is money lent to cover day-to-day costs such as payroll, suppliers and rent while cash from customers is still on its way. The business draws the funds, uses them to bridge the gap and repays the lender over an agreed period.
 
-Ours is a bridge for a timing problem, so it suits companies that are healthy and have a cashflow gap.
+Ours is a bridge for a timing problem, so it suits companies that are healthy and have a cashflow gap. We do not work with startups or pre-revenue companies.
 
 ## How to get a working capital loan
 
@@ -49,4 +49,4 @@ Send a short note on your business, and we will set up a 20-minute first call to
 
 Shaheen Funding LLC, Licensed in Sharjah Media City Free Zone, Trade Licence No. 2649746.01. Shams Business Center, Al Messaned, Sharjah, UAE.
 
-Source: https://shaheenfunding.com/working-capital-loan-dubai/ (last reviewed 9 December 2026)
+Source: https://shaheenfunding.com/working-capital-loan-dubai/ (last reviewed 29 December 2026)

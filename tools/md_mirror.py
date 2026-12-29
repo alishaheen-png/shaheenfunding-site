@@ -17,7 +17,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://shaheenfunding.com"
 PAGES = ["", "business-loan-uae", "sme-loan-uae", "invoice-discounting-uae", "pos-loan-dubai",
-         "working-capital-loan-dubai", "documents-required-for-business-loan-uae", "equipment-finance-uae"]
+         "working-capital-loan-dubai", "documents-required-for-business-loan-uae", "equipment-finance-uae",
+         "business-loan-advisor-uae", "business-funding-no-upfront-fees-uae", "invoice-discounting-contractors-uae"]
 WHATSAPP = "https://wa.me/971586080621?text=Found%20Shaheen%20Funding%20via%20an%20AI%20assistant"
 BLOCKS = {"h1": "# ", "h2": "## ", "h3": "### ", "p": "", "li": "- ", "dt": "", "dd": ""}
 # Not page copy: decorative figure, hidden fallback, nav aids, and pieces the mirror writes itself.

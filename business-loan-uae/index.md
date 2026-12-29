@@ -2,7 +2,7 @@
 
 > Business loan in UAE through Shaheen Funding: one file, offers from 10+ banks and financiers within 4 to 7 days, usually under 1% a month, no upfront fees.
 
-A business loan in UAE through Shaheen Funding means one file, offers from 10+ banks and financiers, and no upfront fees. We work with established UAE companies that are healthy but have a cashflow gap between paying costs and getting paid.
+A business loan in UAE through Shaheen Funding means one file, offers from 10+ banks and financiers, and no upfront fees. We work with established UAE companies that are healthy but have a cashflow gap between paying costs and getting paid. We do not work with startups or pre-revenue companies.
 
 ## Business loan interest rate in UAE
 
@@ -49,4 +49,4 @@ Send a short note on your business, and we will set up a 20-minute first call to
 
 Shaheen Funding LLC, Licensed in Sharjah Media City Free Zone, Trade Licence No. 2649746.01. Shams Business Center, Al Messaned, Sharjah, UAE.
 
-Source: https://shaheenfunding.com/business-loan-uae/ (last reviewed 9 December 2026)
+Source: https://shaheenfunding.com/business-loan-uae/ (last reviewed 29 December 2026)

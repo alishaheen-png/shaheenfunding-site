@@ -1,4 +1,4 @@
-One-page site for shaheenfunding.com. Static HTML, no build step, no tracking. GitHub Pages serves `main` from the root, so a push to `main` is live.
+One-page site for shaheenfunding.com. Static HTML, no build step, no cookies. `site.js` requests bare `/v/<event>/<source>/<page>` paths so Cloudflare can count sources and contact clicks. GitHub Pages serves `main` from the root, so a push to `main` is live.
 
 - `index.html`, `404.html`: the pages. All copy matches the product brief PDF; change one, change the other.
 - `site.css`: the whole design. Every colour, size and duration is a token in `:root`.
