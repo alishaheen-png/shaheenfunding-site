@@ -25,7 +25,8 @@ PAGES = ["", "business-loan-uae", "sme-loan-uae", "invoice-discounting-uae", "po
          "cash-facility-uae",
          "short-term-business-loan-uae",
          "long-term-business-loan-uae",
-         "business-loan-requirements-uae"]
+         "business-loan-requirements-uae",
+         "about"]
 WHATSAPP = "https://wa.me/971586080621?text=Found%20Shaheen%20Funding%20via%20an%20AI%20assistant"
 BLOCKS = {"h1": "# ", "h2": "## ", "h3": "### ", "p": "", "li": "- ", "dt": "", "dd": ""}
 # Not page copy: decorative figure, hidden fallback, nav aids, and pieces the mirror writes itself.

@@ -4,9 +4,9 @@
 
 Equipment finance in UAE from Shaheen Funding covers raw materials, stock and equipment, so manufacturing companies fill orders before buyers pay. Offers come from 10+ banks and financiers, usually under 1% a month. We charge no upfront fees and earn a success fee only after the funds reach your account.
 
-## Working capital finance for manufacturers in UAE
+## What is equipment finance in UAE?
 
-Working capital finance for manufacturers in UAE is funding that pays for goods moving between you and your buyers, so you can buy stock and ship orders before payment arrives. We arrange it for manufacturers as funding for stock and materials.
+Equipment finance in UAE from Shaheen Funding covers raw materials, stock and equipment, so manufacturing companies fill orders before buyers pay.
 
 The offers come from 10+ UAE banks and financiers, and you choose between them.
 
@@ -24,11 +24,9 @@ It is for established manufacturers whose buyers pay in 60, 90 or 120 days while
 
 A manufacturer buys raw materials, makes the goods and then waits for the buyer to pay. The funding covers that wait, so the next order is not held up while the last one is unpaid.
 
-We take your file to the heads of business banking and SME lending, and offers come back within 4 to 7 days.
-
-## How does it work for a manufacturer
-
 A manufacturer buys materials before it sells the goods. Funding for those materials lets you accept the large order now and repay after your buyer pays.
+
+We take your file to the heads of business banking and SME lending, and offers come back within 4 to 7 days.
 
 Funds land 2 to 4 weeks after you sign. We charge no upfront fees and earn a success fee only after the funds reach your account.
 
@@ -59,4 +57,4 @@ Send a short note on your business, and we will set up a 20-minute first call to
 
 Shaheen Funding LLC, Licensed in Sharjah Media City Free Zone, Trade Licence No. 2649746.01. Shams Business Center, Al Messaned, Sharjah, UAE.
 
-Source: https://shaheenfunding.com/equipment-finance-uae/ (last reviewed 9 December 2026)
+Source: https://shaheenfunding.com/equipment-finance-uae/ (last reviewed 30 December 2026)

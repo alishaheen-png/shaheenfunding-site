@@ -68,6 +68,8 @@ With your sign-off we submit the case, and the funds land 2 to 4 weeks after you
 
 - [SME loan in UAE](https://shaheenfunding.com/sme-loan-uae/)
 
+- [Business loan requirements in UAE](https://shaheenfunding.com/business-loan-requirements-uae/)
+
 - [Shaheen Funding home](https://shaheenfunding.com/)
 
 ## Contact

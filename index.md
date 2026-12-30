@@ -1,6 +1,6 @@
 # Funding for UAE businesses, from the lenders that fit
 
-> Independent, licensed advisors for UAE business finance. Offers from 10+ UAE banks and financiers within 4 to 7 days, funds in 2 to 4 weeks, no upfront fees.
+> Independent, licensed advisors for UAE business finance. Offers from 10+ banks and financiers in 4 to 7 days, funds 2 to 4 weeks after you sign, no upfront fees.
 
 We are a licensed advisory firm in the UAE. We take your file straight to the decision-makers at each lender, so you never chase a junior banker. You then choose from several offers, usually under 1% a month.
 

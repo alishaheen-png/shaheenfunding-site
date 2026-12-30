@@ -14,7 +14,7 @@ Funds land 2 to 4 weeks after you sign. We charge no upfront fees and earn a suc
 
 Lenders ask for four documents: your trade licence, the last 12 months of bank statements, VAT returns for the last 4 quarters and your Memorandum of Association (MOA). We sign a mutual NDA first, then collect the file and anything extra a bank asks for.
 
-The full list is on our page on the [documents required for a business loan in UAE](https://shaheenfunding.com/documents-required-for-business-loan-uae/). Beyond the paperwork, we work with companies that have a timing problem: clients pay in 60, 90 or 120 days while payroll and supplier bills fall due in 30.
+The full list is on our page on the [documents required for a business loan in UAE](https://shaheenfunding.com/documents-required-for-business-loan-uae/). The turnover and years in business that UAE lenders publish are on our page on [business loan requirements in UAE](https://shaheenfunding.com/business-loan-requirements-uae/). Beyond the paperwork, we work with companies that have a timing problem: clients pay in 60, 90 or 120 days while payroll and supplier bills fall due in 30.
 
 ## How to get a business loan in UAE
 
@@ -35,6 +35,20 @@ One bank sees one side of your business, and a refusal ends the search. When 10+
 - [Working capital loan in Dubai](https://shaheenfunding.com/working-capital-loan-dubai/)
 
 - [Documents required for a business loan in UAE](https://shaheenfunding.com/documents-required-for-business-loan-uae/)
+
+- [Business loan requirements in UAE](https://shaheenfunding.com/business-loan-requirements-uae/)
+
+- [Loan against commercial property in UAE](https://shaheenfunding.com/business-loan-against-property-uae/)
+
+- [Business debt buyout in UAE](https://shaheenfunding.com/business-loan-buyout-uae/)
+
+- [Revolving credit facility in UAE](https://shaheenfunding.com/revolving-credit-facility-uae/)
+
+- [Cash facility in Dubai](https://shaheenfunding.com/cash-facility-uae/)
+
+- [Short term business loan in UAE](https://shaheenfunding.com/short-term-business-loan-uae/)
+
+- [Long term business loan in UAE](https://shaheenfunding.com/long-term-business-loan-uae/)
 
 - [Shaheen Funding home](https://shaheenfunding.com/)
 

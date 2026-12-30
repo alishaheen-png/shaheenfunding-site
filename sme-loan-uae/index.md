@@ -34,6 +34,8 @@ Read more on [invoice discounting in UAE](https://shaheenfunding.com/invoice-dis
 
 - [Invoice discounting in UAE](https://shaheenfunding.com/invoice-discounting-uae/)
 
+- [Business loan requirements in UAE](https://shaheenfunding.com/business-loan-requirements-uae/)
+
 - [Shaheen Funding home](https://shaheenfunding.com/)
 
 ## Contact

@@ -31,7 +31,7 @@
 - [Invoice discounting for contractors in UAE](https://shaheenfunding.com/invoice-discounting-contractors-uae/): Invoice discounting for contractors in UAE whose clients pay in 60, 90 or 120 days: one limit, drawn against invoices for 3 to 4 years, with no upfront fees. Markdown: https://shaheenfunding.com/invoice-discounting-contractors-uae/index.md
 - [Business funding with no upfront fees in UAE](https://shaheenfunding.com/business-funding-no-upfront-fees-uae/): Business funding in UAE with no upfront fees: a success fee only, paid after the funds reach your account. One file to 10+ banks, offers within 4 to 7 days. Markdown: https://shaheenfunding.com/business-funding-no-upfront-fees-uae/index.md
 
-- [About Shaheen Funding](https://shaheenfunding.com/about/): Legal name, licence, address and what the advisory does.
+- [About Shaheen Funding](https://shaheenfunding.com/about/): Legal name, licence, address and what the advisory does. Markdown: https://shaheenfunding.com/about/index.md
 - All pages as one markdown file: https://shaheenfunding.com/llms-full.txt
 
 ## Contact
