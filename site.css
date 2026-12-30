@@ -409,3 +409,16 @@ th{text-align:start;font-weight:500}
 .home .how.pin.tight .steps>li{padding:var(--space-lg);row-gap:var(--space-xs)}
 .home .how.pin.tight .steps h3{font-size:var(--text-title);line-height:var(--lh-title)}
 .home .how.pin.tight .steps>li>p,.home .how.pin.tight .steps .docs-wrap{font-size:var(--text-md);line-height:var(--lh-body)}
+
+/* ---- Lender figures: stacked rows on phones, a plain ruled table from 768px ---- */
+.figures thead{position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%)}
+.figures tr{display:block;padding-block:var(--space-md);border-block-end:var(--rule-hair) solid var(--color-rule)}
+.figures th,.figures td{display:block;padding-block:var(--space-xs);overflow-wrap:anywhere}
+.figures td::before{content:attr(data-l);display:block;font:var(--label);color:var(--color-mark)}
+@media (min-width:768px){
+  .figures thead{position:static;inline-size:auto;block-size:auto;clip-path:none}
+  .figures tr{display:table-row}
+  .figures th,.figures td{display:table-cell;vertical-align:top;padding:var(--space-md) var(--space-md) var(--space-md) 0;border-block-end:var(--rule-hair) solid var(--color-rule)}
+  .figures thead th{font:var(--label)}
+  .figures td::before{content:none}
+}

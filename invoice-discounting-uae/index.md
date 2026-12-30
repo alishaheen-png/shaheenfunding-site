@@ -40,6 +40,32 @@ You issue an invoice, draw cash against it from your approved limit, and repay w
 
 Offers arrive within 4 to 7 days, and funds land 2 to 4 weeks after you sign. We charge no upfront fees and earn a success fee only after the funds reach your account.
 
+## What UAE lenders publish for invoice finance
+
+- **Share of the invoice advanced**: What lenders publish: 80% to 100%; Lenders publishing it: 5 lenders
+
+- **Payback period per invoice**: What lenders publish: 30 to 180 days; Lenders publishing it: 5 lenders
+
+- **Smallest funding amount**: What lenders publish: AED 50,000 to AED 500,000; Lenders publishing it: 2 lenders
+
+- **Minimum time in business**: What lenders publish: 6 months to 2 years; Lenders publishing it: 4 lenders
+
+- **Minimum turnover**: What lenders publish: AED 100,000 to over AED 300,000 a month, or AED 8,000,000 a year; Lenders publishing it: 3 lenders
+
+UAE lenders publish these figures. We read them between 26 November and 29 December 2026, and each count covers the lenders whose terms we read. They are not Shaheen Funding's own criteria, and each lender decides case by case.
+
+## How much of an invoice can I borrow against in UAE?
+
+UAE lenders publish advances of 80% to 100% of the invoice value, and 90% is the most common limit.
+
+On an invoice of AED 200,000, a 90% advance is AED 180,000 now. The rest comes when your client pays, less the lender's charge. Lenders publish 30 to 180 days for each invoice to be repaid.
+
+## What turnover and years in business do I need for invoice discounting?
+
+Lenders that publish a minimum for invoice finance ask for 6 months to 2 years in business. On turnover, one asks for AED 100,000 a month, one for more than AED 300,000 a month and one for AED 8,000,000 a year.
+
+Lenders also look at who owes you the money, so a list of your main clients and how long they take to pay helps your file. For other kinds of loan, see [business loan requirements in UAE](https://shaheenfunding.com/business-loan-requirements-uae/).
+
 ## Related funding
 
 - [Invoice discounting for contractors in UAE](https://shaheenfunding.com/invoice-discounting-contractors-uae/)
@@ -61,4 +87,4 @@ Send a short note on your business, and we will set up a 20-minute first call to
 
 Shaheen Funding LLC, Licensed in Sharjah Media City Free Zone, Trade Licence No. 2649746.01. Shams Business Center, Al Messaned, Sharjah, UAE.
 
-Source: https://shaheenfunding.com/invoice-discounting-uae/ (last reviewed 29 December 2026)
+Source: https://shaheenfunding.com/invoice-discounting-uae/ (last reviewed 30 December 2026)
